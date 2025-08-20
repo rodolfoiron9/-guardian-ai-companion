@@ -5,6 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
+![CI](https://github.com/rodolfoiron9/-guardian-ai-companion/workflows/CI/badge.svg?branch=themelas)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange.svg)
 
 ## 🌟 Overview
@@ -32,8 +33,8 @@ Guardian AI Companion is an innovative 3D animated AI assistant that combines th
 
 ```bash
 # Clone the repository
-git clone https://github.com/rodolfoiron9/guardian-ai-companion.git
-cd guardian-ai-companion
+git clone https://github.com/rodolfoiron9/-guardian-ai-companion.git
+cd -guardian-ai-companion
 
 # Create virtual environment
 python -m venv venv
@@ -183,8 +184,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Documentation**: [Full Project Brief](Guardian_AI_Companion_Project_Brief.md)
-- **Issues**: [GitHub Issues](https://github.com/rodolfoiron9/guardian-ai-companion/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/rodolfoiron9/guardian-ai-companion/discussions)
+- **Issues**: [GitHub Issues](https://github.com/rodolfoiron9/-guardian-ai-companion/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/rodolfoiron9/-guardian-ai-companion/discussions)
 
 ---
 
