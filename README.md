@@ -190,4 +190,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ by [rodolfoiron9](https://github.com/rodolfoiron9)**
 
-*Guardian AI Companion - Your intelligent, secure, and extensible AI buddy!*
+*Guardian AI Companion - Your intelligent, secure, and extensible AI buddy!*# -guardian-ai-companion
