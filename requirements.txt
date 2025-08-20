@@ -1,7 +1,7 @@
 # Core Dependencies
 asyncio
 aiofiles==23.2.1
-aiohttp==3.8.6
+aiohttp==3.12.14
 
 # 3D Graphics and UI
 pygame==2.5.2
@@ -9,13 +9,13 @@ PyOpenGL==3.1.7
 PyOpenGL-accelerate==3.1.7
 moderngl==5.8.2
 numpy==1.24.3
-Pillow==10.0.1
+Pillow==10.3.0
 
 # AI and Machine Learning
-torch==2.1.0
+torch==2.8.0
 torchvision==0.16.0
 torchaudio==2.1.0
-transformers==4.35.0
+transformers==4.53.0
 sentence-transformers==2.2.2
 huggingface-hub==0.17.3
 datasets==2.14.6
@@ -38,8 +38,8 @@ face-recognition==1.3.0
 dlib==19.24.2
 
 # Cybersecurity
-cryptography==41.0.7
-requests==2.31.0
+cryptography==44.0.1
+requests==2.32.4
 beautifulsoup4==4.12.2
 python-nmap==0.7.1
 scapy==2.5.0
@@ -60,7 +60,7 @@ configparser==6.0.0
 # Networking
 websockets==11.0.3
 flask==3.0.0
-flask-cors==4.0.0
+flask-cors==6.0.0
 socketio==5.9.0
 
 # Database
@@ -72,20 +72,20 @@ alembic==1.12.1
 click==8.1.7
 rich==13.6.0
 colorama==0.4.6
-tqdm==4.66.1
+tqdm==4.66.3
 psutil==5.9.6
 
 # Development and Testing
 pytest==7.4.3
 pytest-asyncio==0.21.1
 pytest-cov==4.1.0
-black==23.10.1
+black==24.3.0
 flake8==6.1.0
 mypy==1.6.1
 
 # Deployment
 pyinstaller==6.1.0
-setuptools==68.2.2
+setuptools==78.1.1
 wheel==0.41.3
 
 # Security
